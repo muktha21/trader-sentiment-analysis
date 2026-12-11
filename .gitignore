@@ -1,0 +1,16 @@
+# Data files (downloaded locally via src/analysis.py or manually into data/)
+data/*.csv
+*.csv
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
